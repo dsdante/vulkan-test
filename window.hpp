@@ -21,9 +21,10 @@ private:
     const int WIDTH = 800;
     const int HEIGHT = 600;
 
-    GLFWwindow *window;
+    GLFWwindow* window;
     vk::raii::Context context;
     vk::raii::Instance vkInstance = nullptr;
+    vk::raii::PhysicalDevice physicalDevice = nullptr;
 
     Window();
     ~Window();
