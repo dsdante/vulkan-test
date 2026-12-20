@@ -1,5 +1,8 @@
 #pragma once
 
+#define VULKAN_HPP_NO_STRUCT_CONSTRUCTORS
+#include <vulkan/vulkan_raii.hpp>
+
 struct GLFWwindow;
 
 // Singleton GLFW window
@@ -19,6 +22,8 @@ private:
     const int HEIGHT = 600;
 
     GLFWwindow *window;
+    vk::raii::Context context;
+    vk::raii::Instance vkInstance = nullptr;
 
     Window();
     ~Window();
